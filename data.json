@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-26T12:20:57.954Z",
+  "generated_at": "2026-12-27T12:21:07.642Z",
   "monthly_ceiling_usd": 500,
   "monthly_alert_ratio": 0.8,
   "month_to_date": {
     "monthStart": "2026-12-01",
-    "today": "2026-12-26",
-    "mtdUsd": 184.41,
-    "ratio": 0.37,
+    "today": "2026-12-27",
+    "mtdUsd": 191.08,
+    "ratio": 0.38,
     "tripped": false,
     "byVendor": {
-      "anthropic": 177.81,
+      "anthropic": 184.48,
       "elevenlabs": 0,
       "twilio": 6.6,
       "other": 0
     }
   },
   "daily": [
-    {
-      "date": "2026-11-25",
-      "anthropic": 6.67,
-      "elevenlabs": 0,
-      "twilio": 0,
-      "other": 0,
-      "total": 6.67
-    },
     {
       "date": "2026-11-26",
       "anthropic": 6.67,
@@ -266,6 +258,14 @@
     },
     {
       "date": "2026-12-26",
+      "anthropic": 6.67,
+      "elevenlabs": 0,
+      "twilio": 0,
+      "other": 0,
+      "total": 6.67
+    },
+    {
+      "date": "2026-12-27",
       "anthropic": 6.67,
       "elevenlabs": 0,
       "twilio": 0,
